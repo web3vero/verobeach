@@ -27,10 +27,10 @@ Then open http://127.0.0.1:8137/index.html
 ## Files
 
 - `index.html`, the hub page, single file, CSS in the head, images in `assets/`.
-- `assets/hero.webp`, sunrise over the Indian River Lagoon, used at the top of the page.
+- `assets/hero.webp`, sunrise over the Atlantic at Jaycee Park, boardwalk through sea oats and sea grapes, used at the top of the page.
 - `assets/logo.webp`, sun over a wave, used in the header and as favicon.
-- `assets/fishing.webp`, fisherman casting at dawn, in the VeroTides card.
-- `assets/social.webp`, aerial barrier island and lagoon, used as the social share image.
+- `assets/lagoon-sunset.webp`, sunset over the Indian River Lagoon from Riverside Park, Barber Bridge, in the VeroTides card.
+- `assets/round-island.webp`, Round Island Riverside Park boardwalk over the lagoon, used as the social share image.
 - `PROJECTS.md`, project list with status and links.
 
 ## Architecture
